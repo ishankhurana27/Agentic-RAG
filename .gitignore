@@ -1,0 +1,25 @@
+# Python cache and build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Streamlit cache
+.streamlit/
+.streamlit_cache/
+.streamlit_logs/
+
+# Uploaded PDFs and document store
+document_store/pdfs/*
+!document_store/pdfs/.gitkeep   # Keep_
